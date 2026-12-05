@@ -54,7 +54,7 @@ jobs:
             -t $ECR_REGISTRY/$ECR_REPOSITORY:$IMAGE_TAG .
 
       - name: Trivy vulnerability scan
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@master
         with:
           image-ref: 184618321241.dkr.ecr.ap-southeast-2.amazonaws.com/ousl-student-service:${{ github.sha }}
           format: table
